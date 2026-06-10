@@ -1,0 +1,81 @@
+import type { NavItem } from "@/types";
+
+export const navigationItems: NavItem[] = [
+  {
+    label: "Sobre Mim",
+    href: "/sobre",
+    icon: "User",
+    description: "Minha história, trajetória e objetivos",
+    color: "#6366f1",
+  },
+  {
+    label: "Projetos",
+    href: "/projetos",
+    icon: "FolderKanban",
+    description: "Projetos concluídos, ativos e futuros",
+    color: "#8b5cf6",
+  },
+  {
+    label: "Servidores",
+    href: "/servidores",
+    icon: "Server",
+    description: "Monitoramento e infraestrutura",
+    color: "#22c55e",
+  },
+  {
+    label: "Games",
+    href: "/games",
+    icon: "Gamepad2",
+    description: "Meus jogos, conquistas e horas jogadas",
+    color: "#ef4444",
+  },
+  {
+    label: "Música",
+    href: "/musica",
+    icon: "Music",
+    description: "O que estou ouvindo e playlists favoritas",
+    color: "#1db954",
+  },
+  {
+    label: "Templaty",
+    href: "/templaty",
+    icon: "Building2",
+    description: "Minha empresa, serviços e roadmap",
+    color: "#0ea5e9",
+  },
+  {
+    label: "Equipamentos",
+    href: "/equipamentos",
+    icon: "Monitor",
+    description: "Meu setup, dispositivos e periféricos",
+    color: "#f59e0b",
+  },
+  {
+    label: "Ideias",
+    href: "/ideias",
+    icon: "Lightbulb",
+    description: "Biblioteca de ideias e inovações",
+    color: "#eab308",
+  },
+  {
+    label: "CyberDesk",
+    href: "/cyberdesk",
+    icon: "Terminal",
+    description: "Case study do projeto CyberDesk",
+    color: "#14b8a6",
+  },
+  {
+    label: "Futuro",
+    href: "/futuro",
+    icon: "Rocket",
+    description: "Timeline interativa de metas e visão",
+    color: "#a855f7",
+  },
+  {
+    label: "Contato",
+    href: "/contato",
+    icon: "Mail",
+    description: "Redes sociais e formulário de contato",
+    color: "#ec4899",
+  },
+];

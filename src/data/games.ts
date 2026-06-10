@@ -1,0 +1,83 @@
+import type { Game } from "@/types";
+
+export const games: Game[] = [
+  {
+    id: "g1",
+    name: "Counter-Strike 2",
+    coverUrl: "/images/games/cs2.jpg",
+    hoursPlayed: 1847,
+    lastPlayed: "2025-06-01",
+    achievements: { total: 167, completed: 89 },
+    favorite: true,
+  },
+  {
+    id: "g2",
+    name: "Cyberpunk 2077",
+    coverUrl: "/images/games/cyberpunk.jpg",
+    hoursPlayed: 312,
+    lastPlayed: "2025-05-20",
+    achievements: { total: 44, completed: 38 },
+    favorite: true,
+  },
+  {
+    id: "g3",
+    name: "Red Dead Redemption 2",
+    coverUrl: "/images/games/rdr2.jpg",
+    hoursPlayed: 285,
+    lastPlayed: "2025-04-15",
+    achievements: { total: 52, completed: 41 },
+    favorite: true,
+  },
+  {
+    id: "g4",
+    name: "GTA V",
+    coverUrl: "/images/games/gtav.jpg",
+    hoursPlayed: 520,
+    lastPlayed: "2025-03-10",
+    achievements: { total: 69, completed: 55 },
+    favorite: true,
+  },
+  {
+    id: "g5",
+    name: "Valorant",
+    coverUrl: "/images/games/valorant.jpg",
+    hoursPlayed: 430,
+    lastPlayed: "2025-05-28",
+    achievements: { total: 0, completed: 0 },
+    favorite: false,
+  },
+  {
+    id: "g6",
+    name: "Minecraft",
+    coverUrl: "/images/games/minecraft.jpg",
+    hoursPlayed: 890,
+    lastPlayed: "2025-05-15",
+    achievements: { total: 122, completed: 78 },
+    favorite: false,
+  },
+  {
+    id: "g7",
+    name: "The Witcher 3",
+    coverUrl: "/images/games/witcher3.jpg",
+    hoursPlayed: 195,
+    lastPlayed: "2024-12-20",
+    achievements: { total: 78, completed: 65 },
+    favorite: false,
+  },
+  {
+    id: "g8",
+    name: "Elden Ring",
+    coverUrl: "/images/games/eldenring.jpg",
+    hoursPlayed: 148,
+    lastPlayed: "2025-01-30",
+    achievements: { total: 42, completed: 28 },
+    favorite: false,
+  },
+];
+
+export const gameStats = {
+  totalGames: 142,
+  totalHoursPlayed: 4627,
+  totalAchievements: 574,
+  completedAchievements: 394,
+};
